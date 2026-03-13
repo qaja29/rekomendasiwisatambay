@@ -1,0 +1,24 @@
+# CodeIgniter 4 specific
+/vendor/
+/writable/*
+!/writable/.gitkeep
+/.env
+.env
+
+# Composer
+composer.phar
+/composer.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swo
+*.swp
+
+# Project specific
+/public/uploads/*
+!/public/uploads/.gitkeep
